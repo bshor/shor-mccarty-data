@@ -15,9 +15,11 @@ Earlier releases are on the [Harvard Dataverse](https://americanlegislatures.com
 
 ## Citation
 
-Please cite the data and the paper:
+Please cite the data and the papers:
 
 Shor, Boris, and Nolan McCarty. 2011. "The Ideological Mapping of American Legislatures." *American Political Science Review* 105(3): 530–551. [doi:10.1017/S0003055411000153](https://doi.org/10.1017/S0003055411000153)
+
+Shor, Boris, and Nolan McCarty. 2022. "Two Decades of Polarization in American State Legislatures." *Journal of Political Institutions and Political Economy* 3(3–4): 343–370. [doi:10.1561/113.00000063](https://doi.org/10.1561/113.00000063)
 
 ## License
 
