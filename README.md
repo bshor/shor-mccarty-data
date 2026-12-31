@@ -13,7 +13,19 @@ Common-space ideology scores for U.S. state legislators and legislative chambers
 
 In R, load the `.rds` files with `readRDS()`; no packages are needed.
 
-Earlier releases are on the [Harvard Dataverse](https://americanlegislatures.com/data/).
+## Earlier releases
+
+Copies of earlier releases are here, and the originals are on the [Harvard Dataverse](https://dataverse.harvard.edu/dataverse/bshor):
+
+- [January 2025](https://github.com/bshor/shor-mccarty-data/releases/tag/january-2025) (1993–2022)
+- [April 2023](https://github.com/bshor/shor-mccarty-data/releases/tag/april-2023) (1993–2020)
+- [July 2020](https://github.com/bshor/shor-mccarty-data/releases/tag/july-2020) (1993–2018)
+- [May 2018](https://github.com/bshor/shor-mccarty-data/releases/tag/may-2018) (1993–2016)
+- [June 2015](https://github.com/bshor/shor-mccarty-data/releases/tag/june-2015) (1993–2014)
+- [July 2014](https://github.com/bshor/shor-mccarty-data/releases/tag/july-2014) (1993–2013)
+- [May 2013](https://github.com/bshor/shor-mccarty-data/releases/tag/may-2013) (1993–2011)
+
+The first release, from 2012, is the [replication data](https://doi.org/10.7910/DVN/RCMM6E) for the 2011 paper.
 
 ## Citation
 
@@ -25,4 +37,4 @@ Shor, Boris, and Nolan McCarty. 2022. "Two Decades of Polarization in American S
 
 ## License
 
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for the January 2025 and December 2026 releases. Releases before 2025 are [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), as on Dataverse.
