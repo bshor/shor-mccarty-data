@@ -6,10 +6,12 @@ Common-space ideology scores for U.S. state legislators and legislative chambers
 
 | File | Contents |
 |---|---|
-| `shor-mccarty-1993-2024-individual-december-2026` (`.dta`, `.csv`) | One ideology score per legislator, with years served and districts |
-| `shor-mccarty-1993-2024-aggregate-december-2026` (`.dta`, `.csv`) | Chamber and party medians, polarization and related measures by state and year |
+| `shor-mccarty-1993-2024-individual-december-2026` (`.rds`, `.dta`, `.csv`) | One ideology score per legislator, with years served and districts |
+| `shor-mccarty-1993-2024-aggregate-december-2026` (`.rds`, `.dta`, `.csv`) | Chamber and party medians, polarization and related measures by state and year |
 | `codebook-individual-december-2026.pdf`, `codebook-aggregate-december-2026.pdf` | Codebooks |
-| `shor-mccarty-1993-2024-december-2026.zip` | All four data files |
+| `shor-mccarty-1993-2024-december-2026.zip` | The Stata and CSV data files |
+
+In R, load the `.rds` files with `readRDS()`; no packages are needed.
 
 Earlier releases are on the [Harvard Dataverse](https://americanlegislatures.com/data/).
 
